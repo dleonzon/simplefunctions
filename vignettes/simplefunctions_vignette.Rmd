@@ -1,0 +1,32 @@
+---
+title: "simplefunctions_vignette"
+output: html_document
+---
+
+---
+title: simplefunctions User Guide
+author: Dimitri Leonzon
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{simplefunctions User Guide}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+## Introduction
+
+The `simplefunctions` package provides simple math utility functions.
+A basic math expression example is the Pythagorean formula:
+
+\[
+x^2 + y^2 = z^2
+\]
+
+## Examples
+
+```{r}
+library(simplefunctions)
+
+square(5)
+mean_safe(c(1, 2, 3, NA))
+distance(c(1,2), c(4,6))

@@ -1,0 +1,20 @@
+Package: simplefunctions
+Title: Simple Math Utility Functions for Basic Calculations
+Version: 0.0.0.9000
+Authors@R: 
+    person(Dimitri, Leonzon,
+           email = leonzon@usf.edu,
+           role = c("aut","cre"))
+Description: 
+    Provides simple math helper functions such as squaring numbers,
+    computing averages, and calculating distances. Includes basic
+    defensive programming checks, an S3 object system example,
+    and an R Markdown vignette for demonstration.
+Depends: 
+    R (>= 3.1.2)
+Imports:
+License: CC0
+LazyData: true
+URL: https://github.com/dleonzon/simplefunctions
+BugReports: https://github.com/dleonzon/simplefunctions/issues
+
